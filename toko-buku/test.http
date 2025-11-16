@@ -1,0 +1,8 @@
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Coba Buku",
+  "author": "User",
+  "year": 2025
+}
